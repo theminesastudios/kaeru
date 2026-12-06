@@ -9,11 +9,11 @@ import {
 	UserCommandBuilder,
 	GalleryBuilder,
 	GalleryItemBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	UserContextMenuInteraction,
 	InteractionCommand,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji } from "../utils/index.ts";
 
 const userInfo: InteractionCommand = {

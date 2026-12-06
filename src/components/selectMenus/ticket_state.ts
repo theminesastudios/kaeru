@@ -4,12 +4,12 @@ import {
 	ModalBuilder,
 	TextInputBuilder,
 	TextInputStyle,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionComponent,
 	MessageComponentInteraction,
 	StringSelectInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji } from "../../utils/index.ts";
 import {
 	canUseTicketStaffControls,

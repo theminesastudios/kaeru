@@ -2,7 +2,7 @@ import type {
 	ButtonInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../../utils/database.ts";
 import { buildCreateIssueModal } from "../../utils/createTicketFlow.ts";
 

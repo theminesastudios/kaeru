@@ -6,12 +6,12 @@ import {
 	ActionRowBuilder,
 	ButtonBuilder,
 	ButtonStyle,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionCommand,
 	CommandInteraction,
 	MessageActionRowComponent,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { generateKaruJson } from "../config/ai.ts";
 import {
 	emojis,

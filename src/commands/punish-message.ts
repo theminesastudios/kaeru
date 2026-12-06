@@ -10,12 +10,12 @@ import {
 	SeparatorSpacingSize,
 	StringSelectMenuBuilder,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionCommand,
 	MessageActionRowComponent,
 	MessageContextMenuInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import {
 	applyPunishmentCase,
 	buildPunishmentFailureContainer,

@@ -3,7 +3,7 @@ import type {
 	InteractionComponent,
 	InteractionCommand,
 	InteractionModal,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import {
 	PUNISH_MESSAGE_CUSTOM_REASON_MODAL_ID,
 	PUNISH_MESSAGE_REASON_SELECT_ID,

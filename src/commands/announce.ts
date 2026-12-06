@@ -13,7 +13,7 @@ import {
 	IntegrationType,
 	MiniPermFlags,
 	ChannelType,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji } from "../utils/index.ts";
 
 const announce: InteractionCommand = {

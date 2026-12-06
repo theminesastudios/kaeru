@@ -6,7 +6,7 @@ import {
 	SeparatorSpacingSize,
 	TextDisplayBuilder,
 	ThumbnailBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { generateCloudflareJson } from "../services/cloudflareTextGeneration.ts";
 import { db } from "./database.ts";
 import { DiscordApiError, fetchDiscord } from "./discord.ts";

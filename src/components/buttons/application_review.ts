@@ -7,12 +7,12 @@ import {
 	TextDisplayBuilder,
 	TextInputBuilder,
 	TextInputStyle,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	ButtonInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { InteractionResponseType, MessageFlags } from "discord-api-types/v10";
 import { getEmoji } from "../../utils/index.ts";
 import {

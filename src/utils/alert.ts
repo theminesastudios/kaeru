@@ -6,7 +6,7 @@ import {
 	SeparatorSpacingSize,
 	TextDisplayBuilder,
 	ThumbnailBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { emojis, getEmoji } from "./emojis.ts";
 import type { RecursiveKeyOf } from "./emojis.ts";
 

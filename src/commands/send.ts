@@ -8,13 +8,13 @@ import {
 	IntegrationType,
 	InteractionFlags,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type { APIAttachment } from "discord-api-types/v10";
 import type {
 	CommandInteraction,
 	InteractionCommand,
 	MessageActionRowComponent,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../utils/database.ts";
 import { getEmoji, getOrCreateWebhookUrl, sendAlertMessage } from "../utils/index.ts";
 import {

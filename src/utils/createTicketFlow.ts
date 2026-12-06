@@ -8,8 +8,8 @@ import {
 	TextDisplayBuilder,
 	TextInputBuilder,
 	TextInputStyle,
-} from "@minesa-org/mini-interaction";
-import type { MessageActionRowComponent } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { MessageActionRowComponent } from "mini-interactions";
 import { db } from "./database.ts";
 import { fetchDiscord } from "./discord.ts";
 import { getEmoji } from "./emojis.ts";

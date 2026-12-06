@@ -1,9 +1,9 @@
-import { InteractionFlags } from "@minesa-org/mini-interaction";
+import { InteractionFlags } from "mini-interactions";
 import type {
 	ChannelSelectInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { fetchGuild } from "../../utils/punishment.ts";
 import {
 	PUNISHMENT_RULES_CHANNEL_SELECT_ID,

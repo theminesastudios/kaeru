@@ -8,12 +8,12 @@ import {
 	ButtonStyle,
 	GalleryBuilder,
 	GalleryItemBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionModal,
 	MessageActionRowComponent,
 	ModalSubmitInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji, getEmojiData } from "../../utils/index.ts";
 import { getDiscordRestClient } from "../../utils/rest.ts";
 

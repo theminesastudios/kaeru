@@ -1,9 +1,9 @@
-import { InteractionFlags } from "@minesa-org/mini-interaction";
+import { InteractionFlags } from "mini-interactions";
 import type {
 	ButtonInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../../utils/database.ts";
 import { getEmoji } from "../../utils/index.ts";
 import { addThreadMember } from "../../utils/ticketControls.ts";

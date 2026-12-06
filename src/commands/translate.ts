@@ -3,8 +3,8 @@ import {
 	CommandContext,
 	IntegrationType,
 	InteractionFlags,
-} from "@minesa-org/mini-interaction";
-import type { CommandInteraction, InteractionCommand } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { CommandInteraction, InteractionCommand } from "mini-interactions";
 import { translateText } from "../services/cloudflareTranslation.ts";
 import { deliverDiscordInteractionReply } from "../services/discordInteractionReply.ts";
 import { log } from "../utils/index.ts";

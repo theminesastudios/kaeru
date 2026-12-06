@@ -2,7 +2,7 @@ import type {
 	InteractionComponent,
 	MessageComponentInteraction,
 	StringSelectInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../../utils/database.ts";
 import { fetchDiscord } from "../../utils/discord.ts";
 import {

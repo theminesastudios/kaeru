@@ -13,8 +13,8 @@ import {
 	TextDisplayBuilder,
 	TextInputBuilder,
 	TextInputStyle,
-} from "@minesa-org/mini-interaction";
-import type { CommandInteraction, InteractionCommand } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { CommandInteraction, InteractionCommand } from "mini-interactions";
 import { SelectMenuDefaultValueType } from "discord-api-types/v10";
 import { fetchDiscord } from "../utils/discord.ts";
 import { getEmoji, sendAlertMessage } from "../utils/index.ts";

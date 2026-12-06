@@ -2,11 +2,11 @@ import {
 	ContainerBuilder,
 	InteractionFlags,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionModal,
 	ModalSubmitInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../../utils/database.ts";
 import {
 	buildAuthorizationContainer,

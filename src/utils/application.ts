@@ -18,8 +18,8 @@ import {
 	TextInputBuilder,
 	TextInputStyle,
 	ThumbnailBuilder,
-} from "@minesa-org/mini-interaction";
-import type { MessageActionRowComponent } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { MessageActionRowComponent } from "mini-interactions";
 import type { APIContainerComponent } from "discord-api-types/v10";
 import { db } from "./database.ts";
 import { fetchDiscord } from "./discord.ts";
