@@ -1,5 +1,5 @@
-import { CommandBuilder, CommandContext, IntegrationType } from "@minesa-org/mini-interaction";
-import type { CommandInteraction, InteractionCommand } from "@minesa-org/mini-interaction";
+import { CommandBuilder, CommandContext, IntegrationType } from "mini-interactions";
+import type { CommandInteraction, InteractionCommand } from "mini-interactions";
 import { buildCreateIssueModal, storePendingTicketCreate } from "../utils/createTicketFlow.ts";
 import { sendAlertMessage } from "../utils/index.ts";
 

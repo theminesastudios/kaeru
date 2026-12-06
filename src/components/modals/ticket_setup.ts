@@ -8,8 +8,8 @@ import {
 	ButtonStyle,
 	GalleryBuilder,
 	GalleryItemBuilder,
-} from "@minesa-org/mini-interaction";
-import type { InteractionModal, MessageActionRowComponent } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { InteractionModal, MessageActionRowComponent } from "mini-interactions";
 import { db } from "../../utils/database.ts";
 import { getEmoji } from "../../utils/index.ts";
 

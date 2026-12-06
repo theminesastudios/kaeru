@@ -2,8 +2,8 @@ import type {
 	ButtonInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
-import { MessageFlags } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import { MessageFlags } from "mini-interactions";
 import { fetchDiscord } from "../../utils/discord.ts";
 import { getEmoji } from "../../utils/index.ts";
 import { getInteractionUser } from "../../utils/ticketControls.ts";

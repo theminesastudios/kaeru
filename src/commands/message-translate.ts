@@ -3,12 +3,12 @@ import {
 	IntegrationType,
 	InteractionFlags,
 	MessageCommandBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 
 import type {
 	InteractionCommand,
 	MessageContextMenuInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 
 import { translateText } from "../services/cloudflareTranslation.ts";
 import { deliverDiscordInteractionReply } from "../services/discordInteractionReply.ts";

@@ -2,12 +2,12 @@ import {
 	ContainerBuilder,
 	InteractionFlags,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	ButtonInteraction,
 	InteractionComponent,
 	MessageComponentInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji } from "../../utils/index.ts";
 import {
 	buildTicketLockReasonRow,

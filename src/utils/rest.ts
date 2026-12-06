@@ -1,4 +1,4 @@
-import { DiscordRestClient } from "@minesa-org/mini-interaction";
+import { DiscordRestClient } from "mini-interactions";
 
 let restClient: DiscordRestClient | undefined;
 

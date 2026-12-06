@@ -16,11 +16,11 @@ import {
 	FileUploadBuilder,
 	MiniPermFlags,
 	ChannelType,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	CommandInteraction,
 	InteractionCommand,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../utils/database.ts";
 import { getEmoji, sendAlertMessage } from "../utils/index.ts";
 

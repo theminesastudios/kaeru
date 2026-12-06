@@ -6,8 +6,8 @@ import {
 	StringSelectMenuBuilder,
 	StringSelectMenuOptionBuilder,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
-import type { MessageActionRowComponent } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { MessageActionRowComponent } from "mini-interactions";
 import { db } from "./database.ts";
 import { DiscordApiError, fetchDiscord } from "./discord.ts";
 import { getEmoji, getEmojiData } from "./emojis.ts";

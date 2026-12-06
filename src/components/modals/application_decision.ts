@@ -1,5 +1,5 @@
-import { InteractionFlags } from "@minesa-org/mini-interaction";
-import type { InteractionModal } from "@minesa-org/mini-interaction";
+import { InteractionFlags } from "mini-interactions";
+import type { InteractionModal } from "mini-interactions";
 import { getEmoji } from "../../utils/index.ts";
 import { getInteractionUser } from "../../utils/ticketControls.ts";
 import {

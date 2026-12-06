@@ -1,5 +1,5 @@
-import { InteractionFlags } from "@minesa-org/mini-interaction";
-import type { InteractionModal, ModalSubmitInteraction } from "@minesa-org/mini-interaction";
+import { InteractionFlags } from "mini-interactions";
+import type { InteractionModal, ModalSubmitInteraction } from "mini-interactions";
 import { PUNISH_MESSAGE_CUSTOM_REASON_MODAL_ID, punishFlaggedMessage } from "../../commands/punish-message.ts";
 import { getEmoji } from "../../utils/index.ts";
 

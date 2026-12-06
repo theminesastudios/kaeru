@@ -4,12 +4,12 @@ import {
 	LabelBuilder,
 	TextInputBuilder,
 	TextInputStyle,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionComponent,
 	MessageComponentInteraction,
 	StringSelectInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import {
 	PUNISH_MESSAGE_CUSTOM_REASON_MODAL_ID,
 	PUNISH_MESSAGE_CUSTOM_REASON_VALUE,

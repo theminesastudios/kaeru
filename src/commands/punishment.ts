@@ -11,12 +11,12 @@ import {
 	SeparatorBuilder,
 	SeparatorSpacingSize,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	CommandInteraction,
 	InteractionCommand,
 	MessageActionRowComponent,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import {
 	applyPunishmentCase,
 	buildAvatarUrl,

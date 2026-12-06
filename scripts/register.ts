@@ -1,5 +1,5 @@
 import "dotenv/config";
-import { RoleConnectionMetadataTypes, type RoleConnectionMetadataInput } from "@minesa-org/mini-interaction";
+import { RoleConnectionMetadataTypes, type RoleConnectionMetadataInput } from "mini-interactions";
 
 const ROLE_CONNECTION_METADATA: RoleConnectionMetadataInput[] = [
 	{

@@ -1,8 +1,8 @@
+import { MiniInteraction } from "mini-interactions/node";
 import {
 	AutocompleteContext,
-	MiniInteraction,
 	verifyAndParseInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import {
 	InteractionType,
 	type APIApplicationCommandAutocompleteInteraction,
@@ -150,6 +150,7 @@ async function handleAutocomplete(
 ) {
 	const autocomplete = new AutocompleteContext(interaction);
 	const focusedOption = autocomplete.getFocusedOption(false);
+	const focusedValue = focusedOption ? String(focusedOption.value) : "";
 
 	if (TRANSLATE_COMMANDS.has(interaction.data.name)) {
 		if (!focusedOption || !TRANSLATE_LANGUAGE_OPTIONS.has(focusedOption.name)) {
@@ -157,7 +158,7 @@ async function handleAutocomplete(
 		}
 
 		return autocomplete.respond(
-			getTranslationLanguageChoices(focusedOption.value, 25, interaction.locale),
+			getTranslationLanguageChoices(focusedValue, 25, interaction.locale),
 		);
 	}
 
@@ -169,13 +170,13 @@ async function handleAutocomplete(
 
 	if (interaction.data.name === "create" && focusedOption.name === "server") {
 		return autocomplete.respond(
-			await getCreateServerAutocompleteChoices(user.id, focusedOption.value),
+			await getCreateServerAutocompleteChoices(user.id, focusedValue),
 		);
 	}
 
 	if (interaction.data.name === "switch-ticket" && focusedOption.name === "ticket") {
 		return autocomplete.respond(
-			await getActiveTicketAutocompleteChoices(user.id, focusedOption.value),
+			await getActiveTicketAutocompleteChoices(user.id, focusedValue),
 		);
 	}
 
@@ -198,7 +199,7 @@ async function handleAutocomplete(
 			await getApplicationAutocompleteChoices({
 				guildId: interaction.guild_id ?? null,
 				optionName: name,
-				query: focusedOption.value,
+				query: focusedValue,
 				selected: { button: values.button, page: values.page },
 			}),
 		);
@@ -223,7 +224,7 @@ async function handleAutocomplete(
 				guildId,
 				userId: ownerId,
 				optionName: focusedOption.name,
-				query: focusedOption.value,
+				query: focusedValue,
 			}),
 		);
 	}

@@ -6,11 +6,11 @@ import {
 	MessageCommandBuilder,
 	MiniPermFlags,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionCommand,
 	MessageContextMenuInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { db } from "../utils/database.ts";
 import { fetchDiscord } from "../utils/discord.ts";
 import { getEmoji, sendAlertMessage } from "../utils/index.ts";

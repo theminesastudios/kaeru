@@ -4,8 +4,8 @@ import {
 	InteractionFlags,
 	IntegrationType,
 	MiniPermFlags,
-} from "@minesa-org/mini-interaction";
-import type { CommandInteraction, InteractionCommand } from "@minesa-org/mini-interaction";
+} from "mini-interactions";
+import type { CommandInteraction, InteractionCommand } from "mini-interactions";
 import { db } from "../utils/database.ts";
 import { fetchDiscord } from "../utils/discord.ts";
 import { getEmoji, sendAlertMessage } from "../utils/index.ts";

@@ -3,11 +3,11 @@ import {
 	CommandContext,
 	IntegrationType,
 	InteractionFlags,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	CommandInteraction,
 	InteractionCommand,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { generateCloudflareJson } from "../services/cloudflareTextGeneration.ts";
 import {
 	containerTemplate,

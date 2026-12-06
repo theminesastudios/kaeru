@@ -1,4 +1,4 @@
-import { MiniDatabase } from '@minesa-org/mini-interaction'
+import { MiniDatabase } from 'mini-interactions/database'
 
 type Database = ReturnType<typeof MiniDatabase.fromEnv>
 

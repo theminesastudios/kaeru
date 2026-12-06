@@ -5,11 +5,11 @@ import {
 	IntegrationType,
 	InteractionFlags,
 	TextDisplayBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	CommandInteraction,
 	InteractionCommand,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { getEmoji, sendAlertMessage } from "../utils/index.ts";
 import {
 	getUserOpenTickets,

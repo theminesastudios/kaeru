@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { MiniPermFlags } from "@minesa-org/mini-interaction";
+import { MiniPermFlags } from "mini-interactions";
 
 import punishmentCommand from "../src/commands/punishment.ts";
 import {

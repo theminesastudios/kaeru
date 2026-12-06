@@ -1,7 +1,7 @@
-import { InteractionFlags, MessageFlags } from "@minesa-org/mini-interaction";
+import { InteractionFlags, MessageFlags } from "mini-interactions";
 import { InteractionResponseType } from "discord-api-types/v10";
 import type { APIInteractionResponse } from "discord-api-types/v10";
-import type { InteractionModal, ModalSubmitInteraction } from "@minesa-org/mini-interaction";
+import type { InteractionModal, ModalSubmitInteraction } from "mini-interactions";
 import { getEmoji } from "../../utils/index.ts";
 import { getInteractionUser } from "../../utils/ticketControls.ts";
 import {

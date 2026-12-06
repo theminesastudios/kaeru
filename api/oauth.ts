@@ -1,4 +1,4 @@
-import { MiniInteraction } from "@minesa-org/mini-interaction";
+import { MiniInteraction } from "mini-interactions/node";
 
 type VerificationOptions = Parameters<MiniInteraction["discordOAuthVerificationPage"]>[0];
 type CallbackOptions = Parameters<MiniInteraction["discordOAuthCallback"]>[0];

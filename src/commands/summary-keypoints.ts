@@ -3,11 +3,11 @@ import {
 	IntegrationType,
 	InteractionFlags,
 	MessageCommandBuilder,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import type {
 	InteractionCommand,
 	MessageContextMenuInteraction,
-} from "@minesa-org/mini-interaction";
+} from "mini-interactions";
 import { generateCloudflareJson } from "../services/cloudflareTextGeneration.ts";
 import {
 	getEmoji,
