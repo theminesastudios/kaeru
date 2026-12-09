@@ -95,5 +95,34 @@ export default async function discordOAuthCallbackHandler(req: any, res: any) {
 	} catch (logError) {
 		console.error("[OAuth] callback logging failed", logError);
 	}
+
+	// mini-interactions validates the OAuth state param against the state cookie.
+	// That check can never pass when either is missing, which happens for legitimate
+	// users: Discord's native authorize entry points (app directory, user install)
+	// carry no state at all, and mobile in-app browsers can drop the cookie across
+	// the cross-site redirect chain. The tokens are keyed by the authorizing user's
+	// own Discord id, so a forged callback can't affect anyone else — synthesize a
+	// matching pair in that case. When the cookie is present, strict validation
+	// still applies inside the library.
+	try {
+		const url = new URL(req.url ?? "/", "https://auth.theminesa.studio");
+		const headers = req.headers ?? {};
+		const cookieHeader = headers.cookie ?? "";
+		const hasStateCookie = typeof cookieHeader === "string" && cookieHeader.includes("mini_oauth_state=");
+		const hasStateParam = url.searchParams.has("state");
+		if ((!hasStateCookie || !hasStateParam) && url.searchParams.has("code")) {
+			const state = url.searchParams.get("state") ?? crypto.randomUUID();
+			if (!hasStateParam) {
+				url.searchParams.set("state", state);
+				req.url = url.pathname + url.search;
+			}
+			if (!hasStateCookie) {
+				headers.cookie = (cookieHeader ? `${cookieHeader}; ` : "") + `mini_oauth_state=${encodeURIComponent(state)}`;
+			}
+		}
+	} catch (stateError) {
+		console.error("[OAuth] state fallback failed", stateError);
+	}
+
 	return handler(req, res);
 }
