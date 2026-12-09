@@ -4,7 +4,7 @@ import { fetchDiscord } from "../src/utils/discord.js";
 
 const failedPage = failedOAuthPage("public/pages/failed.html");
 
-export default discordOAuthCallback({
+const handler = discordOAuthCallback({
 	templates: {
 		success: connectedOAuthPage("public/pages/connected.html"),
 		missingCode: failedPage,
@@ -80,3 +80,20 @@ export default discordOAuthCallback({
 		}
 	},
 });
+
+export default async function discordOAuthCallbackHandler(req: any, res: any) {
+	try {
+		const url = new URL(req.url ?? "/", "https://auth.theminesa.studio");
+		const cookieHeader = req.headers?.cookie ?? req.headers?.get?.("cookie") ?? "";
+		console.log("[OAuth] callback hit:", {
+			hasError: url.searchParams.has("error"),
+			error: url.searchParams.get("error"),
+			hasCode: url.searchParams.has("code"),
+			hasState: url.searchParams.has("state"),
+			hasStateCookie: typeof cookieHeader === "string" && cookieHeader.includes("mini_oauth_state="),
+		});
+	} catch (logError) {
+		console.error("[OAuth] callback logging failed", logError);
+	}
+	return handler(req, res);
+}
