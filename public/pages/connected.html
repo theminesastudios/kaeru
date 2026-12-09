@@ -336,8 +336,22 @@
 			}
 
 			@media (max-width: 768px) {
+				header {
+					flex-wrap: wrap;
+					padding: 1rem 1rem 0.5rem;
+				}
 				header .header-spacer {
-					flex: 0;
+					display: none;
+				}
+				header .header-center {
+					flex: 1 1 100%;
+					justify-content: center;
+				}
+				header .header-links {
+					flex: 1 1 100%;
+					justify-content: center;
+					gap: 1rem;
+					margin-top: 0.75rem;
 				}
 				header .header-link {
 					font-size: 0.8rem;
