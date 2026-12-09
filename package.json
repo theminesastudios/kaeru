@@ -26,7 +26,6 @@
   },
   "dependencies": {
     "@google/genai": "^3.0.0",
-    "@vercel/functions": "^1.6.0",
     "dotenv": "^18.0.1",
     "mini-interactions": "^0.17.0",
     "mongodb": "^7.0.0"
