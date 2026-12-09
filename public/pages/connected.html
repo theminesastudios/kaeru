@@ -359,14 +359,23 @@
 			}
 
 			@media (max-width: 600px) {
+				main section {
+					overflow: hidden;
+				}
+				main section > div {
+					width: 100%;
+				}
 				main section div[role="text"] {
-					left: 50px;
+					left: 50%;
 					top: 200px;
-					transform: rotate(0deg);
+					transform: translateX(-50%) rotate(0deg);
+					width: max-content;
+					max-width: calc(100vw - 2rem);
 				}
 				main section .kaeru_mascot {
-					width: 300px;
-					left: 25%;
+					width: 260px;
+					left: 50%;
+					transform: translateX(-50%);
 					top: 0px;
 				}
 				main section .kaeru_sticker {
