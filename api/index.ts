@@ -1,5 +1,5 @@
 import { discordOAuthVerificationPage } from "./oauth.js";
 
 export default discordOAuthVerificationPage({
-	htmlFile: "index.html",
+	htmlFile: "public/pages/index.html",
 });
