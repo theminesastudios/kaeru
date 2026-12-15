@@ -8,6 +8,7 @@ import {
 	TextDisplayBuilder,
 } from "mini-interactions";
 import type { MessageActionRowComponent } from "mini-interactions";
+import { randomInt } from "node:crypto";
 import { db } from "./database.ts";
 import { DiscordApiError, fetchDiscord } from "./discord.ts";
 import { getEmoji, getEmojiData } from "./emojis.ts";
@@ -633,7 +634,7 @@ export async function getRandomStaffMember(guildId: string, staffRoleId: string)
 		return null;
 	}
 
-	return candidates[Math.floor(Math.random() * candidates.length)];
+	return candidates[randomInt(candidates.length)];
 }
 
 export async function assignRandomStaffMember({
